@@ -2,14 +2,14 @@
 A collaborative motion graphics project exploring the positive impact of video games.
 ## 📑 Table of Contents
 
-- [Project Overview](#project-overview)
-- [Team Members](#team-members)
-- [Instructor](#instructor)
-- [Project Plan](#project-plan)
-- [Team Rules](#team-rules)
-- [Team Responsibilities](#team-responsibilities)
-- [KPIs](#key-performance-indicators-kpis)
-- [Project Resources](#project-resources)                                                                                                                                                                                                                                                                                                                                                        ---
+- [Project Overview](#1-project-overview)
+- [Team Members](#2-team-members)
+- [Instructor](#3-instructor)
+- [Project Plan](#4-project-plan)
+- [Team Rules](#5-team-rules)
+- [Team Responsibilities](#6-team-responsibilities)
+- [KPIs](#7-key-performance-indicators-kpis)
+- [Project Resources](#8-project-resources)                                                                              
 
 ## 1. Project Overview
 
