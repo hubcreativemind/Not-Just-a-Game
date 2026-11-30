@@ -2,7 +2,7 @@
 A collaborative motion graphics project exploring the positive impact of video games.
 ## 📑 Table of Contents
 
-- .[Project Overview](#1-project-overview).
+- [Project Overview](#1-project-overview)
 - [Team Members](#2-team-members)
 - [Instructor](#3-instructor)
 - [Team Roles](#4-team-roles)                                                                          
