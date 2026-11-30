@@ -7,8 +7,8 @@ A collaborative motion graphics project exploring the positive impact of video g
 - [Instructor](#3-instructor)
 - [Team Roles](#4-team-roles)                                                                          
  - [Project Resources](#project-resources)
-                                                                                                                              ## 1. Project Overview
-
+                                                                                                                                        
+ ## 1. Project Overview
 ### Project Name
 Not Just a Game
 
