@@ -5,11 +5,7 @@ A collaborative motion graphics project exploring the positive impact of video g
 - [Project Overview](#1-project-overview)
 - [Team Members](#2-team-members)
 - [Instructor](#3-instructor)
-- [Project Plan](#4-project-plan)
-- [Team Rules](#5-team-rules)
-- [Team Responsibilities](#6-team-responsibilities)
-- [KPIs](#7-key-performance-indicators-kpis)
-- [Project Resources](#8-project-resources)                                                                              
+- [Team Roles](#4-team-roles)                                                                          
 
 ## 1. Project Overview
 
@@ -32,8 +28,19 @@ Not Just a Game is a motion graphics project that highlights the positive impact
 5. Marwa Nagy Ahmed
 6. Mohamed Abdallah Mohamed Abdallah
 
----
+---                                                                                                                          
 
 ## 3. Instructor
 
-Ali Abdelrasoul                                                                                                                                                                                                                                                                                                                                                                        
+Ali Abdelrasoul                                                                                                                                                                                                                                                                                                                                                                      
+## 4. Team Roles
+
+| Role | Assigned To |
+|---|---|
+| Project Manager | Ali Abdelrasoul |
+| Team Leader | Mohamed Abdallah |
+| Scriptwriter | Hana Essam |
+| Graphic Designer | All Team Members |
+| Motion Graphics Designer | All Team Members |
+| Video Editor | Fatma Montaser Muhamed Ahmed |
+                                                                                                                                                                                                                                                                                                                                                                 
