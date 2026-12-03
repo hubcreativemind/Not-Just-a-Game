@@ -42,7 +42,7 @@ Ali Abdelrasoul
 | Scriptwriter | Hana Essam |
 | Graphic Designer | All Team Members |
 | Motion Graphics Designer | All Team Members |
-| Video Editor | Fatma Montaser Muhamed Ahmed |
+| Video Editor | Mohamed Abdallah|
                                                                                                                                                                                                                                                         
 ## Project Resources
 [Google Drive – Project Files](https://drive.google.com/drive/folders/1-JeCBW_qKQndha4U3-VZs1RPqlnuTCVH)                                                                                                        
